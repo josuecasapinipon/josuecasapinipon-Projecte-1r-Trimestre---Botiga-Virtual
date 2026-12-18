@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+html, body {
+    height: 100%;
+    background: #fafafa;
+    color: #111;
+    line-height: 1.5;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Barra superior ocupando el 100% de ancho */
+nav {
+    width: 100%;
+    background: #fff;
+    border-bottom: 1px solid #111;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.marca {
+    font-weight: 900;
+    font-size: 20px;
+    letter-spacing: -0.5px;
+    color: #111;
+    text-decoration: none;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+}
+
+nav ul a {
+    color: #111;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav ul a:hover {
+    text-decoration: underline;
+    color: #d90429;
+}
+
+/* Contenido central */
+main {
+    max-width: 1050px;
+    width: 100%;
+    margin: 50px auto;
+    padding: 0 20px;
+    flex: 1;
+}
+
+.portada {
+    border-bottom: 1px solid #111;
+    padding-bottom: 30px;
+    margin-bottom: 35px;
+}
+
+.portada h1 {
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    margin-bottom: 10px;
+}
+
+.portada p {
+    color: #555;
+    font-size: 16px;
+}
+
+.btn {
+    background: #111;
+    color: #fff;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-block;
+    border: 1px solid #111;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #d90429;
+    border-color: #d90429;
+}
+
+/* Tablas y cuadrículas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    margin-bottom: 25px;
+}
+
+th, td {
+    border: 1px solid #111;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #111;
+    color: #fff;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.item {
+    background: #fff;
+    border: 1px solid #111;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.caja-foto {
+    background: #efefef;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: #666;
+    margin-bottom: 18px;
+    border: 1px solid #ddd;
+}
+
+.categoria {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #666;
+}
+
+.item h3 { font-size: 18px; margin: 4px 0 12px; }
+.precio { font-size: 20px; font-weight: 800; margin-bottom: 18px; }
+.item .btn { width: 100%; text-align: center; margin-top: auto; }
+
+form { max-width: 500px; display: flex; flex-direction: column; gap: 12px; }
+label { font-weight: 600; font-size: 14px; }
+input, textarea { padding: 10px; border: 1px solid #111; background: #fff; }
+
+/* Pie de página siempre abajo del todo y a ancho completo */
+footer {
+    width: 100%;
+    background: #fff;
+    border-top: 1px solid #111;
+    text-align: center;
+    padding: 22px;
+    margin-top: auto;
+    font-size: 13px;
+    color: #666;
+}
