@@ -1,172 +1,223 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Helvetica Neue', Arial, sans-serif;
-}
-
-html, body {
-    height: 100%;
-    background: #fafafa;
-    color: #111;
-    line-height: 1.5;
-}
-
 body {
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    margin: 0;
 }
 
-/* Barra superior ocupando el 100% de ancho */
-nav {
-    width: 100%;
-    background: #fff;
-    border-bottom: 1px solid #111;
-    padding: 20px 6%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+.capcalera {
+    background-color: #0f172a;
+    padding: 18px 40px;
 }
 
-.marca {
-    font-weight: 900;
-    font-size: 20px;
-    letter-spacing: -0.5px;
-    color: #111;
+.logo {
+    color: #38bdf8;
+    font-size: 24px;
+    font-weight: bold;
     text-decoration: none;
 }
 
-nav ul {
-    list-style: none;
-    display: flex;
-    gap: 28px;
+ul {
+    list-style-type: none;
+    background-color: #1e293b;
+    margin: 0;
+    padding: 0 40px;
+    overflow: hidden;
 }
 
-nav ul a {
-    color: #111;
+ul li {
+    float: left;
+}
+
+ul li a {
+    display: block;
+    color: #cbd5e1;
     text-decoration: none;
+    padding: 12px 20px;
+    font-weight: bold;
     font-size: 14px;
-    font-weight: 600;
 }
 
-nav ul a:hover {
-    text-decoration: underline;
-    color: #d90429;
+ul li a:hover {
+    color: white;
 }
 
-/* Contenido central */
-main {
-    max-width: 1050px;
-    width: 100%;
-    margin: 50px auto;
-    padding: 0 20px;
-    flex: 1;
+.contingut {
+    width: 900px;
+    margin: 30px auto 80px auto;
 }
 
-.portada {
-    border-bottom: 1px solid #111;
-    padding-bottom: 30px;
-    margin-bottom: 35px;
+.banner {
+    background-color: #1e293b;
+    color: white;
+    padding: 40px;
+    border-radius: 12px;
 }
 
-.portada h1 {
-    font-size: 42px;
-    font-weight: 800;
-    letter-spacing: -1.5px;
-    margin-bottom: 10px;
+.etiqueta {
+    background-color: #2563eb;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
 }
 
-.portada p {
-    color: #555;
-    font-size: 16px;
-}
-
-.btn {
-    background: #111;
-    color: #fff;
-    padding: 12px 24px;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 600;
+.boto {
     display: inline-block;
-    border: 1px solid #111;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    border: none;
     cursor: pointer;
+    font-size: 14px;
 }
 
-.btn:hover {
-    background: #d90429;
-    border-color: #d90429;
+.boto-blanc {
+    background-color: white;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+    margin-right: 10px;
 }
 
-/* Tablas y cuadrículas */
-table {
-    width: 100%;
-    border-collapse: collapse;
-    background: #fff;
-    margin-bottom: 25px;
+.caixa {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
 }
 
-th, td {
-    border: 1px solid #111;
-    padding: 12px;
-    text-align: left;
+.avantatges {
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
 }
 
-th {
-    background: #111;
-    color: #fff;
-}
-
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 20px;
-}
-
-.item {
-    background: #fff;
-    border: 1px solid #111;
-    padding: 24px;
-    display: flex;
-    flex-direction: column;
-}
-
-.caja-foto {
-    background: #efefef;
-    height: 150px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: 700;
-    color: #666;
-    margin-bottom: 18px;
-    border: 1px solid #ddd;
+.avantatges span {
+    display: inline-block;
+    width: 32%;
 }
 
 .categoria {
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    color: #666;
+    display: inline-block;
+    width: 150px;
+    text-align: center;
+    text-decoration: none;
+    color: #0f172a;
+    margin-top: 0;
 }
 
-.item h3 { font-size: 18px; margin: 4px 0 12px; }
-.precio { font-size: 20px; font-weight: 800; margin-bottom: 18px; }
-.item .btn { width: 100%; text-align: center; margin-top: auto; }
+.cercle {
+    width: 55px;
+    height: 55px;
+    line-height: 55px;
+    background-color: #0f172a;
+    color: #38bdf8;
+    border-radius: 50%;
+    margin: 0 auto 10px auto;
+    font-weight: bold;
+}
 
-form { max-width: 500px; display: flex; flex-direction: column; gap: 12px; }
-label { font-weight: 600; font-size: 14px; }
-input, textarea { padding: 10px; border: 1px solid #111; background: #fff; }
+.producte {
+    display: inline-block;
+    width: 245px;
+    margin-right: 15px;
+    vertical-align: top;
+}
 
-/* Pie de página siempre abajo del todo y a ancho completo */
-footer {
+.foto-cpu {
+    display: block;
     width: 100%;
-    background: #fff;
-    border-top: 1px solid #111;
-    text-align: center;
-    padding: 22px;
-    margin-top: auto;
+    height: 150px;
+    object-fit: contain;
+    background-color: white;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 8px;
+}
+
+.marca {
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 5px;
+}
+
+.preu {
+    color: #2563eb;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.esquerra {
+    display: inline-block;
+    width: 560px;
+    vertical-align: top;
+    margin-right: 20px;
+}
+
+.dreta {
+    display: inline-block;
+    width: 270px;
+    vertical-align: top;
+    margin-top: 0;
+}
+
+.item {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.mini-foto {
+    display: inline-block;
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    background-color: white;
+    vertical-align: middle;
+    margin-right: 15px;
+}
+
+.dades-item {
+    display: inline-block;
+    width: 310px;
+    vertical-align: middle;
+}
+
+.quantitat {
+    border: 1px solid #cbd5e1;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-right: 15px;
+}
+
+.linia-total {
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.linia-total span {
+    float: right;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    padding: 15px 40px;
     font-size: 13px;
-    color: #666;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
 }
